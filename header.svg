@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Jamal El Hizazi · Siwane</title>
+  <desc id="desc">Independent software developer building Android apps, developer tools, and open-source projects.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#101B25"/>
+      <stop offset="1" stop-color="#071919"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#91F5D0"/>
+      <stop offset=".52" stop-color="#299E94"/>
+      <stop offset="1" stop-color="#126C75"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#2DD4BF" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#96E8DB" stroke-opacity=".075"/>
+    </pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1198" height="318" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#base)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <ellipse cx="1010" cy="145" rx="245" ry="220" fill="url(#glow)"/>
+    <path d="M760 0v72l104 104h336M784 320v-60l96-96h320M1088 0v60l-34 34h146" fill="none" stroke="#69E0D0" stroke-opacity=".20" stroke-width="2"/>
+    <path d="M0 270h230l29 29h331" fill="none" stroke="#57D5BD" stroke-opacity=".18" stroke-width="2"/>
+    <circle cx="864" cy="176" r="4" fill="#86F7DD"/>
+    <circle cx="880" cy="164" r="4" fill="#86F7DD"/>
+    <circle cx="1054" cy="94" r="4" fill="#86F7DD"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="60" y="39" width="166" height="34" rx="17" fill="#1C3534" stroke="#59BCAB" stroke-opacity=".5"/>
+      <circle cx="78" cy="56" r="5" fill="#9FF3C7"/>
+      <text x="92" y="61" font-size="16" font-weight="700" letter-spacing="1.4" fill="#B1EBDC">SIWANE.XYZ</text>
+      <text x="58" y="149" fill="#F3F9F8" font-size="64" font-weight="700" letter-spacing="-1.5">Jamal El Hizazi</text>
+      <text x="62" y="193" fill="#91E6D7" font-size="27" font-weight="600">Independent software developer</text>
+      <path d="M62 223h578" stroke="#77D8CC" stroke-opacity=".22"/>
+      <text x="62" y="263" fill="#C5D9DB" font-size="21" letter-spacing=".7">Android  ·  Developer tools  ·  Open source</text>
+    </g>
+    <g transform="translate(978 156)">
+      <circle r="108" stroke="#3AD3C2" stroke-width="1.5" stroke-dasharray="5 10" stroke-opacity=".32" fill="none"/>
+      <path d="M-89-52 0-104 89-52 89 52 0 104-89 52Z" fill="#0D292C" stroke="url(#teal)" stroke-width="3"/>
+      <path d="M-72-42 0-84 72-42 72 42 0 84-72 42Z" fill="none" stroke="#8AF3DC" stroke-opacity=".24"/>
+      <path d="m-32-29-30 29 30 29m64-58 30 29-30 29m-25-51-11 44" stroke="url(#teal)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="0" cy="-104" r="4.5" fill="#9FF3C7"/>
+      <circle cx="89" cy="52" r="4.5" fill="#9FF3C7"/>
+      <circle cx="-89" cy="52" r="4.5" fill="#9FF3C7"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="28" fill="none" stroke="#299E94" stroke-opacity=".85" stroke-width="2"/>
+</svg>
